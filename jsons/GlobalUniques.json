@@ -1,0 +1,6 @@
+{
+    "name": "No AI Wonders", 
+    "uniques": [
+		"Cannot build [Wonder] buildings <for [AI player] Civilizations>",
+	]
+}
